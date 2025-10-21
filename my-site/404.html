@@ -1,0 +1,8 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Redirecting…</title>
+<script>
+  // Redirect all unknown routes back to index.html (handy for SPAs or deep links)
+  const url = new URL(window.location.href);
+  window.location.replace(url.origin + url.pathname.replace(/\/[^/]*$/, '/') + 'index.html');
+</script>

@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Portfolio • GitHub Pages</title>
+  <meta name="description" content="Personal portfolio hosted on GitHub Pages." />
+  <meta property="og:title" content="My Portfolio" />
+  <meta property="og:description" content="Personal portfolio hosted on GitHub Pages." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" href="./assets/favicon.svg" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="container nav">
+      <a class="brand" href="#">My Portfolio</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Hello, I’m <span class="accent">Your Name</span> 👋</h1>
+        <p class="tagline">Business Analyst & IT Enthusiast based in Darwin, Australia.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="#contact">Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>About</h2>
+          <p>
+            I enjoy turning complex problems into simple, beautiful, and intuitive solutions. 
+            This site is hosted on <strong>GitHub Pages</strong> and deployed automatically on each commit.
+          </p>
+          <p>
+            Update this text in <code>index.html</code>, tweak styles in <code>styles.css</code>, 
+            and add interactivity in <code>script.js</code>.
+          </p>
+        </div>
+        <div class="card">
+          <h3 class="card-title">Quick Facts</h3>
+          <ul class="list">
+            <li>Location: Darwin, NT</li>
+            <li>Focus: Business Analysis, Data, Web</li>
+            <li>Tools: Jira, Confluence, SQL, Power BI</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section alt">
+      <div class="container">
+        <h2>Projects</h2>
+        <div class="cards">
+          <article class="card">
+            <h3 class="card-title">Pink Cockatoo Bioacoustics</h3>
+            <p>AI-driven monitoring and phylogeographic mapping research.</p>
+            <a class="btn small" href="#" target="_blank" rel="noopener">View</a>
+          </article>
+          <article class="card">
+            <h3 class="card-title">NT Events Platform</h3>
+            <p>Multi-role team project for events discovery and bookings.</p>
+            <a class="btn small" href="#" target="_blank" rel="noopener">View</a>
+          </article>
+          <article class="card">
+            <h3 class="card-title">Data Dashboards</h3>
+            <p>Power BI reports for tourism and community insights.</p>
+            <a class="btn small" href="#" target="_blank" rel="noopener">View</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="container">
+        <h2>Skills</h2>
+        <ul class="tags">
+          <li>Agile / Scrum</li><li>BPMN</li><li>SQL</li><li>Power BI</li><li>Jira</li><li>Lucidchart</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="section alt">
+      <div class="container">
+        <h2>Contact</h2>
+        <p>Best way to reach me: <a href="mailto:you@example.com">you@example.com</a></p>
+        <form class="contact" onsubmit="return false;">
+          <label>Name <input type="text" placeholder="Your name" /></label>
+          <label>Email <input type="email" placeholder="your@email.com" /></label>
+          <label>Message <textarea placeholder="How can I help?"></textarea></label>
+          <button class="btn primary" onclick="app.sayHi()">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name • Hosted on GitHub Pages</p>
+      <a class="small" href="https://github.com">GitHub</a>
+    </div>
+  </footer>
+
+  <script src="./script.js"></script>
+</body>
+</html>
